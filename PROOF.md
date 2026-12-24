@@ -4,6 +4,7 @@
 - **Repository:** <https://github.com/linh-math-proofs/bhsw-conjecture-6-1-and-sokal-halfplane-k4-minor-free>
 - **Source problem:** arXiv:math/0012033
 - **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25552281>
+- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-24-000221](https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000221&version=1)
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
@@ -794,7 +795,7 @@ Let $\operatorname{Re}q>3$, so $|q-1|\ge\operatorname{Re}(q-1)>2>1/\rho^\star_3$
 
 *What is checked in Lean.* A computer-checked Lean proof (standard axioms only; the statement `BHSWConj61.main\_target` is checked by Comparator) covers exactly the following: Lemma 2.3(1), the existence and uniqueness of $\rho^\star_\Delta$; Lemma 2.3(2), $1/\rho^\star_\Delta<\Delta-1$; the Lambert-$W$ inequality $1/\rho^\star_\Delta<(\Delta-1)/W((\Delta-1)/2)$, which is the first half of Lemma 2.3(3); the zero-free region $|q-1|>1/\rho^\star_\Delta$ of Theorem A for chromatic polynomials of finite simple $K_4$-minor-free graphs of maximum degree at most $\Delta$; and Consequence 1, $\chi_G(q)\ne0$ for $\operatorname{Re}q>\Delta$. It is archived at <https://doi.org/10.5281/zenodo.25552281>.
 
-*What is not machine-checked.* The following are informal proofs only: the sharpness argument for the leading constant, namely the asymptotic evaluation $(\Delta-1)/W((\Delta-1)/2)=(1+o(1))\Delta/\ln\Delta$ in Lemma 2.3(3) and the matching lower bound from $K_{2,k}$ (quoted from \cite[Corollary 5.2]{BHSW}); Lemma 2.3(4)--(5) and Consequence 2, including the uniform bound with $C=2$; the weighted statements of Theorem A, Theorem A$'$, Proposition S, Theorem B, Remark 3.4, and Theorems C--E with their corollaries.
+*What is not machine-checked.* The following are informal proofs only: the sharpness argument for the leading constant, namely the asymptotic evaluation $(\Delta-1)/W((\Delta-1)/2)=(1+o(1))\Delta/\ln\Delta$ in Lemma 2.3(3) and the matching lower bound from $K_{2,k}$ (quoted from \cite[Corollary 5.2]{BHSW}); Lemma 2.3(4)--(5) and Consequence 2, including the uniform bound with $C=2$; the weighted statements of Theorem A, Theorem A$'$, Proposition S, Theorem B, Remark 3.4, and Theorems C--E with their corollaries. The formalization is independently verified and registered in the Palomar Registry (`PALOMAR-2026-12-24-000221`, <https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000221&version=1>).
 
 ## References
 
